@@ -1,3 +1,5 @@
+package PatternSeries;
+
 import java.util.Scanner;
 public class RectangleCheck {
     public static void main(String[] args) {
